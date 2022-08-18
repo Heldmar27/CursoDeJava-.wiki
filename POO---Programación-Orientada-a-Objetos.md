@@ -28,5 +28,6 @@ En el siguiente ejemplo, se puede observar como de una clase padre hereda atribu
 
 ![lol2](https://user-images.githubusercontent.com/105525139/185240325-29e5cc1c-5ad9-44c2-8f44-0f1822a9bb96.jpg)
 
+~ Montiel, Gastón.
 
 
