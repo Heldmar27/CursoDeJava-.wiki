@@ -24,3 +24,7 @@ Pude utilizar este método ya que mi repositorio no está vacío, porque lo cree
 
 URL de guía en la cual se indica paso a paso como clonar el repositorio: 
 https://docs.github.com/es/repositories/creating-and-managing-repositories/cloning-a-repository
+
+
+
+~ Montiel, Gastón.
