@@ -12,7 +12,7 @@ Es un paradigma de programación. Básicamente, utiliza objetos del mundo real, 
 
 ### ¿Cuáles son los pilares de la programación orientada a objetos?
 
-La programación orientada a objetos cuenta con varias técnicas, pero los pilares básicos que la distinguen son: 
+La programación orientada a objetos cuenta con varias técnicas como; encapsulamiento, abstracción, etc. Pero los pilares básicos que la distinguen son: 
 
 **- Herencia:** Permite derivar una clase. Es decir, teniendo una "Clase-Base" podemos derivar sus atributos y métodos a otras "Sub-Clases", a partir de estas es posible agregar más atributos y métodos sin tener que modificar la clase anterior. Utilizando otra analogía, podríamos entender a la "Clase-Base", como un padre que hereda sus características a sus hijos y estos hacen lo mismo.
 
@@ -29,4 +29,4 @@ En el siguiente ejemplo, se puede observar como de una clase padre hereda atribu
 ![lol2](https://user-images.githubusercontent.com/105525139/185240325-29e5cc1c-5ad9-44c2-8f44-0f1822a9bb96.jpg)
 
 
-~ Montiel, Gastón.
+
